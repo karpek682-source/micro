@@ -1,0 +1,51 @@
+OrderID,CustomerID,OrderDate,Status,SalesChannel
+O001,C001,2025-01-04,Delivered,Online
+O002,C002,2025-01-07,Pending,Store
+O003,C003,2025-01-10,Cancelled,Mobile App
+O004,C004,2025-01-13,Shipped,Marketplace
+O005,C005,2025-01-16,Returned,Online
+O006,C999,2025-01-19,Delivered,Store
+O007,C007,2025-01-22,Pending,Mobile App
+O008,C008,2025-01-25,Cancelled,Marketplace
+O009,C009,2025-01-28,Shipped,Online
+O010,C010,2025-01-31,Returned,Store
+O011,C011,2025-02-03,delivered,Mobile App
+O012,C012,2025-02-06,Pending,Marketplace
+O013,C013,2025-02-09,Cancelled,Online
+O014,C014,2025-02-12,Shipped,Store
+O015,C015,2025-02-15,Returned,Mobile App
+O016,C016,2025-02-18,Delivered,Marketplace
+O017,C017,2025-02-21,Pending,Online
+O018,C018,2025/19/45,Cancelled,Store
+O019,C019,2025-02-27,Shipped,Mobile App
+O020,C020,2025-03-02,Returned,Marketplace
+O021,C021,2025-03-05,Delivered,Online
+O022,C022,2025-03-08,Pending,Store
+O023,C023,2025-03-11,Cancelled,Mobile App
+O024,C024,2025-03-14,Shipped,online
+O025,C025,2025-03-17,Returned,Online
+O026,C026,2025-03-20,Delivered,Store
+O027,C027,2025-03-23,Pending,Mobile App
+O028,C028,2025-03-26,Cancelled,Marketplace
+O029,C029,2025-03-29,Shipped,Online
+O030,C030,2025-04-01,Returned,Store
+O031,C031,2025-04-04,Delivered,Mobile App
+O030,C032,2025-04-07,Pending,Marketplace
+O033,C033,2025-04-10,Cancelled,Online
+O034,C034,2025-04-13,Shipped,Store
+O035,C035,2025-04-16,Returned,Mobile App
+O036,C036,2025-04-19,Delivered,Marketplace
+O037,C037,2025-04-22,Pending,Online
+O038,C038,2025-04-25,Cancelled,Store
+O039,C039,2025-04-28,Shipped,Mobile App
+O040,C040,2025-05-01,Returned,Marketplace
+O041,,2025-05-04,Delivered,Online
+O042,C042,2025-05-07,Pending,Store
+O043,C043,2025-05-10,Cancelled,Mobile App
+O044,C044,2025-05-13,Shipped,Marketplace
+O045,C045,2025-05-16,Returned,Online
+O046,C046,2025-05-19,Delivered,Store
+O047,C047,2025-05-22,Pending,Mobile App
+O048,C048,2025-05-25,Cancelled,Marketplace
+O049,C049,2025-05-28,Shipped,Online
+O050,C050,2025-05-31,Returned,Store

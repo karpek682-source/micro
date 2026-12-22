@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,Price,Stock
+P001,Laptop,Electronics,41670.55,6.0
+P002,Smartphone,Furniture,48278.06,62.0
+P003,Office Chair,,14740.96,188.0
+P004,Dining Table,Home & Kitchen,6930.54,189.0
+P005,Headphones,Electronics,58023.91,22.0
+P006,Keyboard,Electronics,38504.46,8.0
+P007,Mouse,Furniture,2226.91,55.0
+P008,Monitor,Accessories,-1499.0,154.0
+P009,Printer,Home & Kitchen,2015.9,50.0
+P010,USB Cable,Electronics,46626.18,179.0
+P011,Bookshelf,Electronics,35557.26,56.0
+P012,Desk Lamp,Furniture,29363.27,71.0
+P013,Webcam,Accessories,52669.96,1.0
+P014,Tablet,Home & Kitchen,49394.6,40.0
+P015,Router,Electronics,45469.32,-5.0
+P016,External SSD,Electronics,18277.55,55.0
+P017,Power Bank,Furniture,62231.64,86.0
+P018,Speaker,Accessories,6912.11,97.0
+P019,Smartwatch,Home & Kitchen,6556.65,216.0
+P020,Backpack,Electronics,22553.28,67.0
+P021,Laptop Model 21,Electronics,52521.01,186.0
+P022,Smartphone Model 22,electronics,30024.25,31.0
+P023,Office Chair Model 23,Accessories,63260.56,96.0
+P024,Dining Table Model 24,Home & Kitchen,5397.45,75.0
+P025,Headphones Model 25,Electronics,53962.31,158.0
+P026,Keyboard Model 26,Electronics,57588.61,92.0
+P027,Mouse Model 27,Furniture,37654.26,180.0
+P028,Monitor Model 28,Accessories,4799.29,169.0
+P029,Printer Model 29,Home & Kitchen,15044.25,74.0
+P030,USB Cable Model 30,Electronics,unknown,218.0
+P031,Bookshelf Model 31,Electronics,15360.8,25.0
+P032,Desk Lamp Model 32,Furniture,24893.55,116.0
+P033,Webcam Model 33,Accessories,41428.42,93.0
+P034,Tablet Model 34,Home & Kitchen,10822.88,90.0
+P035,Router Model 35,Electronics,13854.31,68.0
+P036,External SSD Model 36,Electronics,45707.48,174.0
+P037,Power Bank Model 37,Furniture,42227.54,155.0
+P038,Speaker Model 38,Accessories,41382.73,136.0
+P039,Smartwatch Model 39,Home & Kitchen,47474.23,41.0
+P038,Backpack Model 40,Electronics,30207.7,69.0
+P041,Laptop Model 41,Electronics,64322.15,163.0
+P042,Smartphone Model 42,Furniture,44823.77,56.0
+P043,Office Chair Model 43,Accessories,44594.23,215.0
+P044,Dining Table Model 44,Home & Kitchen,50009.66,14.0
+P045,Headphones Model 45,Electronics,15118.64,8.0
+P046,Keyboard Model 46,Electronics,52386.27,
+P047,Mouse Model 47,Furniture,17622.1,54.0
+P048,Monitor Model 48,Accessories,59379.82,145.0
+P049,Printer Model 49,Home & Kitchen,57000.86,80.0
+P050,USB Cable Model 50,Electronics,14056.15,127.0
